@@ -118,13 +118,9 @@ ol.st{padding-left:20px;margin:4px 0 8px;font-size:14px}ol.st li{margin-bottom:6
 .fl{animation:fl .5s ease-out}
 @keyframes fl{50%{transform:scale(.96)}}
 @media (prefers-reduced-motion:reduce){.rp,.sp,.sw,.fl{animation:none!important;display:none}}
-.lite #bg:before,.lite .sol,.lite .plane,.lite .ch,.lite .zone,.lite .trc,.lite .pt,.lite .rp,.lite .sp,.lite .sw{display:none!important}
-.lite .scr.on{animation:none}.lite .logo{text-shadow:none}.lite .bar i{transition:none}
-.lt{position:fixed;right:10px;bottom:calc(10px + env(safe-area-inset-bottom,0px));z-index:100;background:rgba(0,0,0,.65);color:#fff;border:1px solid var(--bd);border-radius:20px;padding:7px 12px;font-size:12px;cursor:pointer}
 </style>
 </head>
 <body>
-<button class="lt" id="lt"></button>
 <div id="bg">
 <svg class="zone" viewBox="0 0 400 400"><circle cx="200" cy="200" r="190" fill="none" stroke="#ff2d78" stroke-width="3" stroke-dasharray="14 10"/></svg>
 <svg class="plane" viewBox="0 0 120 40"><path d="M2 20L40 14L70 4H84L74 15L112 17L118 20L112 23L74 25L84 36H70L40 26Z" fill="#0b1220" stroke="#00f0ff" stroke-width="1.5"/></svg>
@@ -254,7 +250,7 @@ var STEPS=[
  {k:"style",q:"ඔයාගේ play style එක? 🎯",s:"ඔයා වඩාත් ගැලපෙන එක",o:function(){return[["rush","Rusher","ඉක්මන් fight"],["bal","Balanced","සාමාන්‍ය"],["snip","Precise","හෙමින් ඉලක්ක"],["drag","Drag Headshot","ඇදලා headshot"]]}},
  {k:"fing",q:"ඇඟිලි කීයෙන්ද ගහන්නේ? 👆",s:"Finger setup",o:function(){return[["2","2 ඇඟිලි"],["3","3 ඇඟිලි"],["4","4 ඇඟිලි"],["th","Thumbs ගාන"]]}}
 ];
-function sweep(){if(document.documentElement.classList.contains("lite"))return;var w=document.createElement("i");w.className="sw";document.body.appendChild(w);setTimeout(function(){w.remove()},600)}
+function sweep(){var w=document.createElement("i");w.className="sw";document.body.appendChild(w);setTimeout(function(){w.remove()},600)}
 function show(id){sweep();document.querySelectorAll(".scr").forEach(function(s){s.classList.remove("on")});$(id).classList.add("on");window.scrollTo(0,0)}
 
 $("b1").addEventListener("click",function(){
@@ -503,12 +499,7 @@ $("pl").innerHTML=PG.map(function(g,i){return '<details'+(i===0?' open':'')+'><s
 $("m3").addEventListener("click",function(){show("ps")});$("p1").addEventListener("click",goS);$("p2").addEventListener("click",function(){show("menu")});
 function fx(x,y){var r=document.createElement("i");r.className="rp";r.style.left=x+"px";r.style.top=y+"px";document.body.appendChild(r);setTimeout(function(){r.remove()},700);
 for(var i=0;i<6;i++){var p=document.createElement("i"),a=Math.random()*6.283,d=45+Math.random()*55;p.className="sp";p.style.left=x+"px";p.style.top=y+"px";p.style.setProperty("--x",Math.cos(a)*d+"px");p.style.setProperty("--y",Math.sin(a)*d+"px");document.body.appendChild(p);(function(q){setTimeout(function(){q.remove()},650)})(p)}}
-document.addEventListener("pointerdown",function(e){if(document.documentElement.classList.contains("lite"))return;var t=e.target.closest("button,summary");if(!t)return;fx(e.clientX,e.clientY);t.classList.remove("fl");void t.offsetWidth;t.classList.add("fl");try{navigator.vibrate&&navigator.vibrate(12)}catch(x){}});
-var LV=null;try{LV=localStorage.getItem("ks_lite")}catch(e){}
-var LO=LV!==null?LV==="1":!!((navigator.deviceMemory&&navigator.deviceMemory<=4)||(navigator.hardwareConcurrency&&navigator.hardwareConcurrency<=4));
-function setL(o){LO=o;document.documentElement.classList.toggle("lite",o);$("lt").textContent=o?"⚡ Lite: ON":"✨ Effects: ON"}
-setL(LO);
-$("lt").addEventListener("click",function(){setL(!LO);try{localStorage.setItem("ks_lite",LO?"1":"0")}catch(e){}});
+document.addEventListener("pointerdown",function(e){var t=e.target.closest("button,summary");if(!t)return;fx(e.clientX,e.clientY);t.classList.remove("fl");void t.offsetWidth;t.classList.add("fl");try{navigator.vibrate&&navigator.vibrate(12)}catch(x){}});
 </script>
 </body>
 </html>
