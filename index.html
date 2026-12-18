@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="KAVIYA SENSI: Free Fire sensitivity generator (0-200 scale), low end phone smooth tips සහ phone settings guide. ඔයාගේ phone එකට ගැලපෙන best sensi ලබාගන්න. Sinhala.">
+<meta name="keywords" content="KAVIYA SENSI, Free Fire sensitivity, Free Fire sensi generator, Free Fire sensi Sri Lanka, low end phone smooth tips, Free Fire lag fix, Free Fire headshot sensi">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#07080f">
+<meta property="og:type" content="website">
+<meta property="og:title" content="KAVIYA SENSI | Free Fire Sensitivity Generator">
+<meta property="og:description" content="ඔයාගේ phone එකට ගැලපෙන Free Fire sensitivity සහ low end phone smooth tips.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🎯%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"KAVIYA SENSI","applicationCategory":"GameApplication","operatingSystem":"Android, iOS","description":"Free Fire sensitivity generator and low end phone smooth tips in Sinhala.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<title>KAVIYA SENSI | Free Fire Sensitivity Generator</title>
+<meta name="claude:search" content="KAVIYA SENSI is a neon-styled Free Fire sensitivity generator in Sinhala. After entering name and age, a step-by-step wizard asks phone brand, model, RAM, refresh rate, fire button size, processor, play style and finger setup, then shows General, Red Dot, 2x, 4x, AWM and Free Look sensitivity on the 0-200 scale. Animated glowing background with soldier silhouettes.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800;900&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#07080f;--card:rgba(16,20,34,.92);--tx:#f0f3fa;--mu:#9aa5bd;--ac:#00f0ff;--ac2:#ff2d78;--ac3:#ffd23f;--bd:rgba(0,240,255,.22);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:light){:root:not([data-theme="light"]){color-scheme:dark;--bg:#07080f;--card:rgba(16,20,34,.92);--tx:#f0f3fa;--mu:#9aa5bd}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#07080f;--tx:#f0f3fa}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:system-ui,-apple-system,"Noto Sans Sinhala","Iskoola Pota",sans-serif;line-height:1.5;min-height:100vh;overflow-x:hidden}
+/* background */
+#bg{position:fixed;inset:0;z-index:0;overflow:hidden;background:radial-gradient(ellipse at 20% 10%,rgba(255,45,120,.28),transparent 55%),radial-gradient(ellipse at 85% 90%,rgba(0,240,255,.26),transparent 55%),#07080f}
+#bg:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(0,240,255,.06) 0 1px,transparent 1px 46px),repeating-linear-gradient(90deg,rgba(0,240,255,.06) 0 1px,transparent 1px 46px)}
+}
+.sol{position:absolute;bottom:-2%;height:78%;opacity:.5}
+.sol.l{left:-14%}
+.sol.r{right:-16%;transform:scaleX(-1)}
+@keyframes fl{50%{translate:0 -10px}}
+.pt{position:absolute;width:3px;height:3px;border-radius:50%;background:var(--ac);animation:up linear infinite;opacity:0}
+@keyframes up{10%{opacity:.9}to{transform:translateY(-105vh);opacity:0}}
+main{position:relative;z-index:1;max-width:520px;margin:0 auto;padding:16px 16px 40px}
+.logo{font-family:Orbitron,"Segoe UI",Impact,sans-serif;font-weight:900;letter-spacing:4px;text-align:center;color:#fff;text-shadow:0 0 8px var(--ac),0 0 20px var(--ac2);}
+@keyframes neon{0%,18%,22%,60%,100%{opacity:1}20%,62%{opacity:.75}}
+.scr{display:none}.scr.on{display:block;animation:in .45s ease}
+@keyframes in{from{opacity:0;transform:translateY(16px)}}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:18px;padding:18px;box-shadow:0 0 24px rgba(0,240,255,.1),inset 0 0 20px rgba(255,45,120,.05);margin-bottom:14px}
+h2{font-size:19px;margin:0 0 4px;text-shadow:0 0 12px rgba(0,240,255,.5)}
+.mu{color:var(--mu);font-size:13px}
+label{display:block;font-weight:600;font-size:14px;margin:14px 0 6px}
+input{width:100%;background:rgba(0,0,0,.35);color:var(--tx);border:1px solid var(--bd);border-radius:12px;padding:14px;font-size:16px;font-family:inherit;outline:0}
+input:focus{border-color:var(--ac);box-shadow:0 0 14px rgba(0,240,255,.4)}
+.go{width:100%;background:linear-gradient(90deg,var(--ac),var(--ac2));color:#05060b;border:0;border-radius:14px;padding:15px;font-size:16px;font-weight:900;letter-spacing:.5px;cursor:pointer;margin:6px 0 10px;box-shadow:0 0 22px rgba(255,45,120,.5);}
+@keyframes pulse{50%{box-shadow:0 0 34px rgba(0,240,255,.7)}}
+.sec{background:rgba(0,0,0,.3);color:var(--tx);border:1px solid var(--bd);border-radius:12px;padding:12px;width:100%;font-size:14px;cursor:pointer;margin-bottom:10px}
+.err{color:var(--ac2);font-size:13px;min-height:18px;margin-top:6px}
+/* loading */
+#load.on{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:80vh;gap:24px}
+#load .logo{font-size:36px}
+.pb{width:80%;height:8px;background:rgba(255,255,255,.1);border-radius:8px;overflow:hidden;box-shadow:0 0 14px rgba(0,240,255,.3)}
+.pb i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--ac),var(--ac2));transition:width .15s;box-shadow:0 0 12px var(--ac)}
+/* wizard */
+.dots{display:flex;gap:6px;margin:6px 0 18px}
+.dots i{flex:1;height:5px;border-radius:5px;background:rgba(255,255,255,.12);transition:.3s}
+.dots i.d{background:linear-gradient(90deg,var(--ac),var(--ac2));box-shadow:0 0 8px var(--ac)}
+.stp{font-family:Orbitron,sans-serif;font-size:12px;color:var(--ac);letter-spacing:2px}
+.big{font-size:23px;font-weight:800;margin:6px 0 4px;line-height:1.3;background:linear-gradient(90deg,#fff,var(--ac));-webkit-background-clip:text;background-clip:text;color:transparent}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.grid.one{grid-template-columns:1fr}
+.tile{background:rgba(0,0,0,.35);border:1px solid var(--bd);border-radius:14px;padding:16px 10px;color:var(--tx);font-size:15px;font-weight:600;cursor:pointer;text-align:center;transition:.2s}
+.tile small{display:block;font-weight:400;color:var(--mu);font-size:12px;margin-top:2px}
+.tile:active,.tile.on{border-color:var(--ac);background:rgba(0,240,255,.14);box-shadow:0 0 18px rgba(0,240,255,.45);transform:scale(.97)}
+.nav{display:flex;gap:10px;margin-top:14px}
+.nav .sec{margin:0}
+/* result */
+.row{margin:16px 0}
+.row .t{display:flex;justify-content:space-between;align-items:baseline;font-size:14px}
+.row b{font-family:Orbitron,sans-serif;font-size:24px;color:var(--ac);text-shadow:0 0 14px var(--ac)}
+.bar{height:9px;background:rgba(255,255,255,.1);border-radius:6px;overflow:hidden;margin-top:6px}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--ac),var(--ac2));box-shadow:0 0 10px var(--ac);transition:width 1.1s cubic-bezier(.2,.8,.2,1)}
+ul{margin:8px 0 0;padding-left:18px;font-size:14px;color:var(--mu)}
+li{margin-bottom:4px}
+.mb{display:block;width:100%;text-align:left;background:var(--card);border:1px solid var(--bd);border-radius:18px;padding:20px 18px;margin-bottom:14px;color:var(--tx);cursor:pointer;box-shadow:0 0 24px rgba(0,240,255,.15);transition:.2s}
+.mb:active{transform:scale(.98);border-color:var(--ac2);box-shadow:0 0 28px rgba(255,45,120,.5)}
+.mb b{display:block;font-family:Orbitron,sans-serif;font-size:19px;letter-spacing:1px;text-shadow:0 0 12px var(--ac)}
+.mb span{display:block;color:var(--mu);font-size:13px;margin-top:4px}
+.mb em{font-style:normal;font-size:30px;float:right;margin-left:10px}
+.wide{grid-column:1/-1}
+#sq{display:none;margin-top:12px}
+details{background:var(--card);border:1px solid var(--bd);border-radius:14px;margin-bottom:10px;overflow:hidden}
+summary{padding:14px;font-weight:700;font-size:15px;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+details[open] summary{color:var(--ac);text-shadow:0 0 10px var(--ac)}
+details ul{padding:0 16px 14px 32px;margin:0;color:var(--tx)}
+details li{margin-bottom:8px}
+.chk li{list-style:"✅ "}
+.ti{padding:10px 0;border-top:1px solid var(--bd)}.ti b{display:block;font-size:14.5px}.ti span{color:var(--mu);font-size:13px;display:block;margin-top:3px}
+.hd{display:inline-block;font-style:normal;font-size:11px;background:linear-gradient(90deg,var(--ac),var(--ac2));color:#06080d;border-radius:8px;padding:1px 7px;margin-left:6px;font-weight:700}
+details .bd{padding:0 16px 8px}
+.ph{flex:0 0 188px;border:3px solid #2b3144;border-radius:22px;background:#0d1018;padding:10px 8px;box-shadow:0 0 18px rgba(0,240,255,.2)}
+.ph .h{font-size:11px;font-weight:700;color:var(--ac);margin-bottom:7px;text-align:center}
+.pr{font-size:11.5px;padding:8px;border-radius:8px;margin-bottom:5px;background:rgba(255,255,255,.07);position:relative}
+.pr.hl{outline:2px solid var(--ac2);box-shadow:0 0 12px var(--ac2);background:rgba(255,45,120,.2);font-weight:700}
+.tp{position:absolute;right:5px;top:5px;animation:tap 1s infinite}
+@keyframes tap{50%{transform:translate(-5px,-4px)}}
+.scs{display:flex;gap:12px;overflow-x:auto;padding:6px 2px 12px}
+ol.st{padding-left:20px;margin:4px 0 8px;font-size:14px}ol.st li{margin-bottom:6px}
+.zone{position:absolute;left:50%;top:44%;width:min(115vw,680px);translate:-50% -50%;opacity:.4;animation:zn 10s ease-in-out infinite alternate}
+@keyframes zn{from{scale:1}to{scale:.42}}
+.plane{position:absolute;top:7%;left:0;width:120px;animation:fly 16s linear infinite}
+@keyframes fly{from{transform:translateX(-140px)}to{transform:translateX(100vw)}}}
+.ch{position:absolute;top:-120px;width:54px;opacity:.85;animation:fall linear infinite}
+@keyframes fall{50%{transform:translate(18px,55vh)}to{transform:translate(-10px,125vh)}}
+.c1{left:14%;animation-duration:19s}.c2{left:52%;width:44px;animation-duration:24s;animation-delay:6s}.c3{left:80%;animation-duration:21s;animation-delay:11s}
+.trc{position:absolute;height:2px;width:150px;right:-10%;background:linear-gradient(90deg,transparent,var(--ac3));rotate:-18deg;opacity:0;animation:tr 5s linear infinite}
+@keyframes tr{10%{opacity:.9}45%,to{translate:-85vw 28vh;opacity:0}}
+@media (prefers-reduced-motion:reduce){#bg *{animation:none!important}.rp,.sp,.sw{display:none}}
+.rp{position:fixed;width:20px;height:20px;border-radius:50%;pointer-events:none;z-index:99;border:2px solid #29b6ff;background:radial-gradient(circle,rgba(41,182,255,.55),transparent 70%);translate:-50% -50%;animation:rp .65s ease-out forwards}
+@keyframes rp{to{scale:7;opacity:0}}
+.sp{position:fixed;width:5px;height:5px;border-radius:50%;background:#7fdcff;pointer-events:none;z-index:99;animation:sp .6s ease-out forwards}
+@keyframes sp{to{transform:translate(var(--x),var(--y)) scale(.3);opacity:0}}
+.sw{position:fixed;left:0;right:0;top:-8px;height:5px;background:linear-gradient(90deg,transparent,#29b6ff,#7fdcff,#29b6ff,transparent);pointer-events:none;z-index:98;animation:sw .55s ease-in forwards}
+@keyframes sw{to{transform:translateY(100vh);opacity:.2}}
+.fl{animation:fl .5s ease-out}
+@keyframes fl{50%{transform:scale(.96)}}
+@media (prefers-reduced-motion:reduce){.rp,.sp,.sw,.fl{animation:none!important;display:none}}
+</style>
+</head>
+<body>
+<div id="bg">
+<svg class="zone" viewBox="0 0 400 400"><circle cx="200" cy="200" r="190" fill="none" stroke="#ff2d78" stroke-width="3" stroke-dasharray="14 10"/></svg>
+<svg class="plane" viewBox="0 0 120 40"><path d="M2 20L40 14L70 4H84L74 15L112 17L118 20L112 23L74 25L84 36H70L40 26Z" fill="#0b1220" stroke="#00f0ff" stroke-width="1.5"/></svg>
+<svg class="ch c1" viewBox="0 0 60 90"><path d="M4 32A26 26 0 0 1 56 32Z" fill="rgba(255,45,120,.35)" stroke="#ff2d78" stroke-width="2"/><path d="M4 32L30 72M56 32L30 72M30 6V72" stroke="#ff2d78" stroke-width="1.2" fill="none"/><circle cx="30" cy="76" r="5" fill="#0b1220" stroke="#00f0ff" stroke-width="1.5"/></svg><svg class="ch c2" viewBox="0 0 60 90"><path d="M4 32A26 26 0 0 1 56 32Z" fill="rgba(255,45,120,.35)" stroke="#ff2d78" stroke-width="2"/><path d="M4 32L30 72M56 32L30 72M30 6V72" stroke="#ff2d78" stroke-width="1.2" fill="none"/><circle cx="30" cy="76" r="5" fill="#0b1220" stroke="#00f0ff" stroke-width="1.5"/></svg><svg class="ch c3" viewBox="0 0 60 90"><path d="M4 32A26 26 0 0 1 56 32Z" fill="rgba(255,45,120,.35)" stroke="#ff2d78" stroke-width="2"/><path d="M4 32L30 72M56 32L30 72M30 6V72" stroke="#ff2d78" stroke-width="1.2" fill="none"/><circle cx="30" cy="76" r="5" fill="#0b1220" stroke="#00f0ff" stroke-width="1.5"/></svg>
+<i class="trc" style="top:22%"></i><i class="trc" style="top:48%;animation-delay:2s"></i><i class="trc" style="top:70%;animation-delay:3.5s"></i>
+<svg class="sol l" viewBox="0 0 200 400" fill="#0b1220" stroke="#00f0ff" stroke-width="1.5"><path d="M92 30c-18 0-30 14-30 32 0 8 2 14 6 19-14 6-30 14-38 30-8 17-10 52-12 90l-10 190h150l-6-190c-1-26 0-50-9-70-8-17-24-26-40-31 4-5 7-11 7-18 0-18-12-32-28-32z"/><path d="M60 52c10-14 40-14 50 0M64 66h46" fill="none"/><path d="M20 210l110-60 8 12-104 70z"/><rect x="118" y="140" width="64" height="10" rx="3" transform="rotate(-24 118 140)"/></svg>
+<svg class="sol r" viewBox="0 0 200 400" fill="#1a0b16" stroke="#ff2d78" stroke-width="1.5"><path d="M100 24c-20 0-34 14-34 34 0 10 3 17 8 22-18 8-38 20-44 40-6 18-4 56-6 90l-8 190h160l-8-190c-2-30 0-60-10-80-8-16-26-26-42-32 5-5 8-12 8-22 0-20-12-32-24-32z"/><path d="M66 50c14-16 48-16 62 0M70 66h54" fill="none"/><circle cx="150" cy="260" r="28" fill="none"/><path d="M40 180h120v22H40z"/></svg>
+</div>
+<noscript><p style="position:relative;z-index:2;padding:20px;color:#fff">KAVIYA SENSI: Free Fire sensitivity generator, low end phone smooth tips සහ phone settings guide. මේ website එක වැඩ කරන්න JavaScript on කරන්න.</p></noscript>
+<main>
+
+<section class="scr on" id="login">
+  <h1 class="logo" style="font-size:34px;margin:34px 0 6px">KAVIYA <br>SENSI</h1>
+  <p class="mu" style="text-align:center;margin:0 0 24px;letter-spacing:2px">FREE FIRE SENSITIVITY GENERATOR</p>
+  <div class="card">
+    <h2>🔐 ඇතුල් වෙන්න</h2>
+    <label for="nm">ඔයාගේ නම</label>
+    <input id="nm" type="text" maxlength="24" autocomplete="off" placeholder="නම ගහන්න">
+    <label for="ag">වයස</label>
+    <input id="ag" type="number" inputmode="numeric" min="8" max="80" placeholder="වයස ගහන්න">
+    <div class="err" id="e1"></div>
+  </div>
+  <button class="go" id="b1">LOGIN ✅</button>
+</section>
+
+<section class="scr" id="load">
+  <div class="logo">KAVIYA<br>SENSI</div>
+  <div class="pb"><i id="pi"></i></div>
+  <div class="mu" id="pt">Loading...</div>
+</section>
+
+<section class="scr" id="menu">
+  <div class="logo" style="font-size:26px;margin:20px 0 6px">KAVIYA SENSI</div>
+  <p class="mu" style="text-align:center;margin:0 0 22px" id="mh"></p>
+  <button class="mb" id="m1"><em>🎯</em><b>SENSI</b><span>ඔයාගේ phone එකට sensitivity generate කරන්න</span></button>
+  <button class="mb" id="m3"><em>📲</em><b>PHONE SETTINGS GUIDE</b><span>Phone එකේ settings වෙනස් කරලා game එක smooth කරන හැටි, පියවරෙන් පියවර</span></button>
+  <button class="mb" id="m2"><em>🚀</em><b>LOW END PHONE SMOOTH TIPS</b><span>Game එක lag නැතුව smooth ගහන්න tips</span></button>
+</section>
+
+<section class="scr" id="wiz">
+  <div class="logo" style="font-size:20px;margin:6px 0 14px">KAVIYA SENSI</div>
+  <div class="card">
+    <div class="dots" id="dots"></div>
+    <div class="stp" id="stp"></div>
+    <div class="big" id="qq"></div>
+    <div class="mu" id="qs"></div>
+    <div class="grid" id="ops"></div>
+    <input id="sq" type="text" placeholder="🔍 Model එක search කරන්න">
+    <input id="mo" type="text" maxlength="30" placeholder="Model එක type කරන්න" style="display:none;margin-top:12px">
+    <div class="nav"><button class="sec" id="bb">⬅ ආපසු</button><button class="sec" id="nx" style="display:none">ඊළඟට ➡</button></div>
+  </div>
+</section>
+
+<section class="scr" id="res">
+  <div class="logo" style="font-size:22px;margin:6px 0 10px">KAVIYA SENSI</div>
+  <div class="card">
+    <h2 id="hr"></h2>
+    <div class="mu" id="hs"></div>
+    <div id="rows"></div>
+  </div>
+  <div class="card">
+    <h2>⚙️ Set කරන හැටි</h2>
+    <ul>
+      <li>Free Fire → Settings → Sensitivity වලට ගිහින් අගයන් දාන්න (0-200 scale).</li>
+      <li>Training Ground එකේ විනාඩි 5-10ක් ටෙස්ට් කරන්න.</li>
+      <li>Crosshair එක ඉලක්කය පහුකරගෙන යනවා නම් 3-5කින් අඩු කරන්න, හෙමින් නම් 3-5කින් වැඩි කරන්න.</li>
+      <li>හැම එකම 200 ට දාන්න එපා. Scopes General එකට වඩා අඩුවෙන් තියෙන්න ඕන.</li>
+    </ul>
+  </div>
+  <button class="go" id="cp">📋 COPY කරන්න</button>
+  <button class="sec" id="rs">🔄 ආයෙ මුල ඉඳන්</button>
+  <button class="sec" id="hm">🏠 Menu එකට යන්න</button>
+  <p class="mu">ඉලක්කම් ආරම්භක අගයන් පමණයි. ටෙස්ට් කරලා ඔයාට ගැලපෙන්න tune කරගන්න. Official Garena tool එකක් නෙවෙයි.</p>
+</section>
+
+<section class="scr" id="ps">
+  <div class="logo" style="font-size:20px;margin:6px 0 10px">PHONE SETTINGS GUIDE</div>
+  <p class="mu" style="margin:0 0 12px">Phone එකේ settings වලින් game එක smooth කරන හැටි, පියවරෙන් පියවර. පහළ තියෙන චිත්‍රවල රතු/රෝස පාටින් පෙන්නන්නේ ඔබන්න ඕන තැන 👆. <b>මේ චිත්‍ර නියම screenshots නෙවෙයි</b>, අදහසක් දෙන්න අඳපු ඒවා. නම් ටිකක් වෙනස් වුණත් path එක එකමයි (brand එක අනුව menu නම් වෙනස් වෙනවා).</p>
+  <div id="pl"></div>
+  <button class="go" id="p1">🎯 SENSI එකට යන්න</button>
+  <button class="sec" id="p2">🏠 Menu එකට යන්න</button>
+</section>
+
+<section class="scr" id="tips">
+  <div class="logo" style="font-size:20px;margin:6px 0 10px">SMOOTH TIPS</div>
+  <p class="mu" style="margin:0 0 10px">Low end phone එකේ Free Fire lag නැතුව ගහන්න ක්‍රම. හැම tip එකකම <b>ඇයි, වෙන්නේ මොකද්ද</b> කියලත් දාලා තියෙනවා. 🔥 ලකුණ තියෙන ඒවා ගොඩක් අය නොදන්න ඒවා. කොහෙන් පටන් ගන්නද කියලා බැරි නම් මුල් කොටස් දෙක කරන්න.</p>
+  <input id="ts" type="text" placeholder="🔍 Tips search කරන්න (උදා: රත්, ping, battery)" style="margin-bottom:8px">
+  <p class="mu" id="tc" style="margin:0 0 10px"></p>
+  <div id="tl"></div>
+  <button class="go" id="t1">🎯 SENSI එකට යන්න</button>
+  <button class="sec" id="t2">🏠 Menu එකට යන්න</button>
+  <p class="mu">Sportskeeda, TalkEsport, Sportsdunia, Android Developers (Google) වගේ මූලාශ්‍ර බලලා එකතු කළා. සමහර tips (උදා: Samsung settings, DNS) සියලු phones වලට එක සමාන නෑ. Phone එක හරිම පරණ නම් සීමාවක් තියෙනවා, ඒක settings වලින් සම්පූර්ණයෙන් වෙනස් කරන්න බෑ.</p>
+</section>
+
+</main>
+<script>
+var $=function(i){return document.getElementById(i)};
+// background particles
+(function(){var b=$("bg");for(var i=0;i<8;i++){var p=document.createElement("i");p.className="pt";p.style.left=Math.random()*100+"%";p.style.bottom="-10px";p.style.animationDuration=(6+Math.random()*9)+"s";p.style.animationDelay=(Math.random()*8)+"s";if(i%3===0){p.style.background="#ff2d78"}b.appendChild(p)}})();
+
+var name="",last="",st=0;
+var A={brand:"",model:"",ram:"4",hz:"60",fb:"m",cpu:"mid",style:"rush",fing:"3"};
+function L(t,p){return t.split(",").map(function(x){return(p||"")+x.trim()})}
+var M={
+"Samsung":L("A03,A03s,A04,A04s,A05,A05s,A06,A10,A10s,A11,A12,A13,A14,A15,A20,A20s,A21s,A22,A23,A24,A25,A30,A31,A32,A33,A34,A35,A50,A51,A52,A53,A54,A55,A70,A71,A72,M12,M13,M14,M21,M31,M32,M33,M51,M53,J2,J7,S9,S10,S20,S20 FE,S21,S22,S23,S24,Note 9,Note 10,Note 20","Galaxy "),
+"Huawei":L("Y5,Y6,Y6p,Y7,Y7p,Y9,Y9 Prime,Y9s,Nova 3i,Nova 5T,Nova 7i,Nova 9,Nova 9 SE,Nova 11,P20 Lite,P30 Lite,P40 Lite,Mate 20 Lite"),
+"Xiaomi / Redmi / Poco":L("Redmi 6A,Redmi 7A,Redmi 8,Redmi 8A,Redmi 9,Redmi 9A,Redmi 9C,Redmi 10,Redmi 10A,Redmi 10C,Redmi 12,Redmi 12C,Redmi 13C,Redmi Note 7,Redmi Note 8,Redmi Note 9,Redmi Note 10,Redmi Note 11,Redmi Note 12,Redmi Note 13,Poco C3,Poco C31,Poco C40,Poco C51,Poco C65,Poco M3,Poco M4,Poco M5,Poco M6,Poco X3,Poco X3 Pro,Poco X4 Pro,Poco X5,Poco X6,Poco F3,Poco F5,Mi 9T,Mi 11 Lite,Xiaomi 12 Lite,Black Shark 4"),
+"Oppo":L("A3s,A5s,A12,A15,A16,A17,A31,A53,A54,A55,A57,A58,A74,A77,A78,A96,F9,F11,F17,F19,Reno 4,Reno 5,Reno 6,Reno 7,Reno 8,Reno 10"),
+"Vivo":L("Y11,Y12,Y15,Y17,Y20,Y21,Y22,Y27,Y33s,Y36,Y51,Y53s,Y91,V19,V21,V23,V25,V27,V29,S1,T1"),
+"Realme":L("C2,C3,C11,C12,C15,C20,C21Y,C25,C30,C33,C35,C51,C53,C55,5,6,7,8,9,10,11,Narzo 30,Narzo 50,Narzo 50A,GT,GT Neo,Note 50"),
+"Infinix":L("Hot 8,Hot 9,Hot 10,Hot 10 Play,Hot 11,Hot 11S,Hot 12,Hot 12 Play,Hot 20,Hot 30,Hot 30 Play,Hot 40,Note 8,Note 10,Note 11,Note 12,Note 30,Smart 5,Smart 6,Smart 7,Smart 8,Zero X"),
+"Tecno":L("Spark 5,Spark 6,Spark 7,Spark 8,Spark 8C,Spark 9,Spark 10,Spark 10C,Spark 20,Camon 16,Camon 17,Camon 18,Camon 19,Camon 20,Pova,Pova 2,Pova 3,Pova 4,Pop 5,Pop 6,Pop 7"),
+"Motorola":L("Moto G7 Power,Moto G8,Moto G9 Play,Moto G10,Moto G20,Moto G30,Moto G31,Moto G32,Moto G42,Moto G52,Moto G62,Moto G73,Moto E7,Moto E13,Edge 30"),
+"OnePlus":L("Nord,Nord CE,Nord 2,6T,7,8,9,10T,11"),
+"Honor":L("X6,X7,X8,X9,8X,9 Lite,Magic 5"),
+"Itel":L("A48,A49,A58,A60,P40,Vision 1,S18,S23"),
+"Nokia":L("C20,C21,C30,G10,G20,5.4,X20"),
+"iPhone":L("6s,7,8,X,XR,XS,11,12,13,14,15,SE","iPhone "),
+"වෙනත්":[]};
+var STEPS=[
+ {k:"brand",q:"ඔයාගේ phone එක මොන වර්ගයද? 📱",s:"Brand එක තෝරන්න",o:function(){return Object.keys(M).map(function(x){return[x,x]})}},
+ {k:"model",q:"Model එක මොකක්ද? 🔎",s:"ලැයිස්තුවේ නැත්නම් වෙනත් තෝරලා type කරන්න",o:function(){return[["වෙනත්","➕ මගේ model එක ලැයිස්තුවේ නෑ"]].concat(M[A.brand].map(function(x){return[x,x]}))}},
+ {k:"ram",q:"RAM එක කීයද? 🧠",s:"Settings → About phone එකේ බලන්න",o:function(){return[["2","2GB"],["3","3GB"],["4","4GB"],["6","6GB"],["8","8GB"],["12","12GB+"]]}},
+ {k:"hz",q:"Refresh rate එක? ⚡",s:"Display settings වල තියෙනවා",o:function(){return[["60","60Hz"],["90","90Hz"],["120","120Hz"],["144","144Hz"]]}},
+ {k:"fb",q:"Fire button එකේ size එක? 🔥",s:"HUD settings වල ඔයා දාලා තියෙන එක",o:function(){return[["s","කුඩා"],["m","මධ්‍යම"],["l","විශාල"]]},one:1},
+ {k:"cpu",q:"Processor එක කොහොමද? 🚀",s:"Device specs",o:function(){return[["low","අඩු","Helio G / Snapdragon 4xx-6xx"],["mid","මධ්‍යම","Snapdragon 7xx"],["high","ඉහළ","Snapdragon 8 / A-series"]]},one:1},
+ {k:"style",q:"ඔයාගේ play style එක? 🎯",s:"ඔයා වඩාත් ගැලපෙන එක",o:function(){return[["rush","Rusher","ඉක්මන් fight"],["bal","Balanced","සාමාන්‍ය"],["snip","Precise","හෙමින් ඉලක්ක"],["drag","Drag Headshot","ඇදලා headshot"]]}},
+ {k:"fing",q:"ඇඟිලි කීයෙන්ද ගහන්නේ? 👆",s:"Finger setup",o:function(){return[["2","2 ඇඟිලි"],["3","3 ඇඟිලි"],["4","4 ඇඟිලි"],["th","Thumbs ගාන"]]}}
+];
+function sweep(){var w=document.createElement("i");w.className="sw";document.body.appendChild(w);setTimeout(function(){w.remove()},600)}
+function show(id){sweep();document.querySelectorAll(".scr").forEach(function(s){s.classList.remove("on")});$(id).classList.add("on");window.scrollTo(0,0)}
+
+$("b1").addEventListener("click",function(){
+  var n=$("nm").value.trim(),a=parseInt($("ag").value,10),e=$("e1");
+  if(n.length<2){e.textContent="නම ගහන්න";return}
+  if(!(a>=8&&a<=80)){e.textContent="නිවැරදි වයසක් ගහන්න";return}
+  e.textContent="";name=n;show("load");
+  var p=0,t=["Loading...","Device profiles load වෙනවා...","Sensi engine ready කරනවා...","Almost ready..."];
+  var iv=setInterval(function(){
+    p+=Math.random()*9+3;if(p>100)p=100;
+    $("pi").style.width=p+"%";$("pt").textContent=t[Math.min(3,Math.floor(p/26))];
+    if(p>=100){clearInterval(iv);setTimeout(function(){$("mh").textContent="ආයුබෝවන් "+name+" 👋 මොකද කරන්න ඕන?";show("menu")},350)}
+  },120);
+});
+
+function skip(){return STEPS[st].k==="model"&&A.brand==="වෙනත්"}
+function render(){
+  var s=STEPS[st];
+  $("sq").style.display=(s.k==="model"&&A.brand!=="වෙනත්")?"block":"none";if(s.k!=="model")$("sq").value="";
+  if(skip()){$("mo").style.display="block";$("ops").innerHTML="";}
+  var d="";STEPS.forEach(function(x,i){d+='<i class="'+(i<=st?"d":"")+'"></i>'});
+  $("dots").innerHTML=d;
+  $("stp").textContent="STEP "+(st+1)+" / "+STEPS.length;
+  $("qq").textContent=s.q;$("qs").textContent=s.s;
+  var g=$("ops"),h="";
+  $("mo").style.display="none";$("nx").style.display="none";
+  if(skip()){$("mo").style.display="block";$("nx").style.display="block";$("qs").textContent="Model එක type කරන්න";g.innerHTML="";return}
+  var f=($("sq").value||"").toLowerCase();s.o().filter(function(o){return !f||s.k!=="model"||o[0]==="වෙනත්"||o[1].toLowerCase().indexOf(f)>-1}).forEach(function(o){h+='<button class="tile'+(A[s.k]===o[0]?" on":"")+(o[0]==="වෙනත්"?" wide":"")+'" data-v="'+o[0]+'">'+o[1]+(o[2]?"<small>"+o[2]+"</small>":"")+"</button>"});
+  g.className="grid"+(s.one?" one":"");g.innerHTML=h;
+}
+$("ops").addEventListener("click",function(e){
+  var b=e.target.closest(".tile");if(!b)return;
+  var s=STEPS[st];A[s.k]=b.dataset.v;
+  b.classList.add("on");
+  if(s.k==="model"&&b.dataset.v==="වෙනත්"){$("ops").innerHTML="";$("mo").style.display="block";$("nx").style.display="block";$("qs").textContent="Model එක type කරන්න";return}
+  setTimeout(next,220);
+});
+function next(){
+  if(st===STEPS.length-1){return finish()}
+  st++;if(STEPS[st].k==="model"&&A.brand==="වෙනත්"){A.model=""}
+  render();
+}
+$("nx").addEventListener("click",function(){A.model=$("mo").value.trim()||"Unknown";next()});
+$("bb").addEventListener("click",function(){if(st===0){show("menu");return}st--;render()});
+
+var NM=["General","Red Dot","2x Scope","4x Scope","AWM Scope","Free Look"];
+var BASE={rush:[150,130,105,90,45,75],bal:[130,110,90,75,38,70],snip:[105,90,75,60,30,65],drag:[165,145,115,95,50,80]};
+var AD={ram:{"2":14,"3":10,"4":6,"6":2,"8":0,"12":-2},hz:{"60":0,"90":-4,"120":-8,"144":-10},fb:{s:2,m:0,l:-2},cpu:{low:6,mid:2,high:0},fing:{"2":4,"3":0,"4":-2,th:8}};
+function calc(){
+  var d=AD.ram[A.ram]+AD.hz[A.hz]+AD.fb[A.fb]+AD.cpu[A.cpu]+AD.fing[A.fing];
+  var v=BASE[A.style].map(function(x,i){var f=i===0?1:(i===5?0.6:(i===4?0.25:0.7));return Math.round(x+d*f)});
+  v[0]=Math.max(40,Math.min(185,v[0]));
+  v[1]=Math.max(35,Math.min(Math.min(180,v[0]-5),v[1]));
+  v[2]=Math.max(30,Math.min(v[1]-5,v[2]));
+  v[3]=Math.max(25,Math.min(v[2]-5,v[3]));
+  v[4]=Math.max(15,Math.min(80,v[4]));
+  v[5]=Math.max(30,Math.min(130,v[5]));
+  return v;
+}
+function finish(){
+  var dev=(A.brand==="වෙනත්"?"":A.brand+" ")+(A.model||"");
+  var v=calc(),h="",t="KAVIYA SENSI - "+dev+" "+A.ram+"GB "+A.hz+"Hz\n";
+  v.forEach(function(x,i){
+    h+='<div class="row"><div class="t"><span>'+NM[i]+'</span><b data-to="'+x+'">0</b></div><div class="bar"><i data-w="'+Math.round(x/2)+'"></i></div></div>';
+    t+=NM[i]+": "+x+"\n";
+  });
+  last=t;$("rows").innerHTML=h;
+  $("hr").textContent="🔥 "+name+"ගේ Sensi";
+  $("hs").textContent=dev+" · "+A.ram+"GB · "+A.hz+"Hz";
+  show("res");
+  setTimeout(function(){
+    document.querySelectorAll(".bar i").forEach(function(b){b.style.width=b.dataset.w+"%"});
+    document.querySelectorAll("b[data-to]").forEach(function(b){
+      var to=+b.dataset.to,c=0,iv=setInterval(function(){c+=Math.ceil(to/25);if(c>=to){c=to;clearInterval(iv)}b.textContent=c},30)
+    });
+  },120);
+}
+$("cp").addEventListener("click",function(){
+  var b=this;
+  try{navigator.clipboard.writeText(last).then(function(){b.textContent="✅ COPY වුණා"},function(){b.textContent="Copy කරන්න බැරි වුණා"})}
+  catch(e){b.textContent="Copy කරන්න බැරි වුණා"}
+});
+function goS(){st=0;render();show("wiz")}
+$("rs").addEventListener("click",goS);$("m1").addEventListener("click",goS);$("t1").addEventListener("click",goS);
+$("m2").addEventListener("click",function(){show("tips")});
+$("hm").addEventListener("click",function(){show("menu")});$("t2").addEventListener("click",function(){show("menu")});
+$("sq").addEventListener("input",render);
+var TIPS=`#🚀 FPS වැඩි කරගන්නේ කොහොමද (ඉහළම බලපෑම මුලින්)
+*FPS එක කීයද කියලා මුලින් බලාගන්න|සමහර phones වල Game Booster / Game Turbo / Game Space panel එකේ FPS පෙන්නනවා. නැත්නම් Training Ground එකේ එකම තැනක කැරකිලා බලන්න: සුමටයිද, කඩ කඩ වෙනවාද. වෙනස්කම් කරන්න කලින් සහ පස්සේ මේක බලන්න.
+1. Graphics → Smooth|FPS වැඩි කරන්න ඇති ලොකුම ක්‍රමය. Rendering බර මුලින්ම අඩු වෙන්නේ මෙතනින්.
+2. Frame rate option එක ඉහළට දාන්න (High / Ultra / Extreme වගේ)|ඒවා phone එකේ chip එක අනුව ඇරෙනවා. Lock වෙලා නම් ඒ phone එකට support නෑ. සමහර phones වල Graphics Smooth දැම්මොත් විතරයි ඉහළ FPS option එක ඇරෙන්නේ. Smooth + High FPS දාලා විනාඩි 5-10ක් ගහලා රත් වෙනවාද, ඇදෙනවාද බලන්න. හොඳ නම් තියාගන්න.
+3. Shadows, High Resolution සහ අමතර effects off|ඒ හැම එකක්ම frame එකක් හදන වෙලාව අඩු කරනවා, ඒ නිසා FPS වැඩි වෙනවා.
+4. සාමාන්‍ය Free Fire (MAX නෙවෙයි) පාවිච්චි කරන්න|MAX එකේ graphics බරයි. RAM/chip දුර්වල phone එකකට සාමාන්‍ය version එකේ FPS හොඳයි.
+*Display refresh rate එක Auto/High තියන්න|Display එක 60Hz ට lock කරලා තියෙනවා නම් FPS එක 60 ට සීමා වෙනවා. 90 FPS ගන්න 90Hz display එකකුත් ඕන.
+5. Game Mode / Performance mode on|CPU/GPU වලට priority දෙනවා, notifications නවත්වනවා.
+6. Battery Saver off|ඒක CPU වේගය සහ refresh rate අඩු කරලා FPS අඩු කරනවා.
+*රත් වීම පාලනය කරන්න (FPS තියාගන්න ප්‍රධානම දේ)|රත් වුණාම throttling නිසා FPS ඉබේම බහිනවා. Case එක ගලවන්න, සෙවනේ ගහන්න, clip-on cooler එකක් පාවිච්චි කරන්න.
+7. RAM හිස් කරන්න: restart කරලා background apps close කරන්න|RAM මදි වුණාම stutter එනවා. FPS එකේ හැම සැරේම වැටීම් අඩු වෙනවා.
+8. Developer options → animation scale 0.5x හෝ off|UI වේගවත් වෙනවා. Game FPS එක ලොකුවට නොවැඩුනත් phone එකේ response එක වැඩි වෙනවා.
+*Display resolution අඩු කරන්න (Samsung/Oppo/Realme: Display → Screen resolution → HD+)|Pixels අඩු වෙනවා නිසා GPU වැඩ අඩුයි, FPS වැඩි වෙනවා. පෙනුම ටිකක් අඩු වෙයි.
+9. Storage 15-20% හිස් කරලා Free Fire cache clear කරන්න|Loading සහ texture reading වේගවත් වෙනවා, stutter අඩු වෙනවා.
+10. System update සහ game update කරන්න|Update වලින් GPU/ game optimization ලැබෙන්න පුළුවන්.
+11. Settings එකින් එක වෙනස් කරලා FPS බලන්න|එකවර ගොඩක් මාරු කළොත් මොන එකෙන්ද වාසිය ලැබුණේ කියලා දැනගන්න බෑ. Training Ground එකේ එකින් එක ටෙස්ට් කරන්න.
+*ඇත්ත සීමාව දැනගන්න|ඔයාගේ chip එකේ හැකියාවට වඩා FPS වැඩි කරන්න බෑ. Settings වලින් ඒ chip එකට පුළුවන් උපරිමය ගන්න පුළුවන් (උදා: 25 → 40+). හරිම පරණ phone එකක් 90 FPS වෙන්නේ නෑ.
+#🎮 Game ඇතුළේ settings
+Graphics → Smooth|Textures සහ effects අඩු වෙලා GPU බර අඩු වෙනවා. Low-end phone එකේ lag වලින් ලොකුම කොටස GPU එකෙන්.
+High FPS → Normal|High FPS වලදී CPU/GPU වැඩියෙන් වැඩ කරලා රත් වෙනවා. Normal දාලා ස්ථාවරව ගහන එක හොඳයි.
+*FPS වැඩි කරන්න ඕනමයි, ඒත් ස්ථාවරවත් තියෙන්න ඕන|FPS වැඩි කරන ක්‍රම ඉහත 🚀 කොටසේ තියෙනවා. ඒත් රත් වෙලා FPS 40 ↔ 56 අතර පැනපැන ඉන්න එක ගහන්න අමාරුයි (Google ගේ Android game guide එකෙත් මේ ගැන කියනවා). ඒ නිසා phone එකට ස්ථාවරව දරන්න පුළුවන් FPS එක තෝරන්න.
+Shadows off|Dynamic shadows ගණනය කරන්න GPU වැඩි වෙලාවක් යනවා.
+High Resolution / HD off|Pixels අඩුවෙන් draw වෙනවා, GPU බර අඩුයි.
+Auto Scale (තියෙනවා නම්) off|Match එක මැද quality වෙනස් වෙද්දී stutter එනවා.
+*සාමාන්‍ය Free Fire පාවිච්චි කරන්න, MAX නෙවෙයි|MAX එක HD graphics නිසා බරයි. RAM අඩු phone වලට සාමාන්‍ය version එක පහසුයි.
+Settings මාරු කරන්නේ lobby එකේදී|Match එක අතරතුර settings ඇරියොත් freeze වෙන්න පුළුවන්.
+Settings මාරු කළාම game එක restart කරන්න|සමහර වෙනස්කම් නැවත load වෙන්නේ restart එකෙන් පස්සේ.
+Voice chat auto on off|Voice data සඳහා network සහ CPU ටිකක් යනවා. Network අවුල් නම් off කරලා බලන්න.
+FPS අඩු නම් sensi වැඩි කරන්න වෙනවා|Lag එකේදී crosshair එක හෙමින් එනවා වගේ දැනෙනවා. Lag fix කළාම sensi 3-5කින් අඩු කරලා බලන්න.
+*Update එකකට පස්සේ පළමු matches වල stutter එනවා නම් බය වෙන්න එපා|අලුත් resources load වෙලා cache නැවත හැදෙනවා. Match 2-3කින් සාමාන්‍ය වෙයි.
+#📱 Game එකට කලින් phone එක
+Phone එක restart කරන්න|RAM clear වෙලා හිරවුණු background processes නවතිනවා. දිග session වලට කලින් කරන්න.
+*Restart වුණාම විනාඩි 1-2ක් ඉන්නකො|Boot වුණාම media scan, app updates, sync වගේ වැඩ එකවර දුවනවා. එවෙලේ game එක ඇරියොත් lag එනවා.
+Background apps close කරන්න|RAM මදි වුණාම Android එක apps kill කරලා නැවත load කරන නිසා stutter එනවා.
+*RAM booster apps පාවිච්චි කරන්න එපා|ඒවා apps kill කළත් Android එක ඒවා ආයෙ ඉබේම open කරනවා. CPU වැඩියෙන් යනවා, ads සහ battery drain එනවා.
+Game Mode on කරන්න|Xiaomi: Game Turbo · Realme/Oppo: Game Space · Samsung: Game Booster · Vivo: Game Mode · Infinix/Tecno: XArena/Game Mode. Notifications අඩු කරලා CPU priority වැඩි කරනවා.
+Battery Saver off|ඒක CPU වේගය සහ refresh rate අඩු කරනවා.
+Performance mode (තියෙනවා නම්) on|Throttling ප්‍රමාද කරයි. ඒත් phone එක වැඩියෙන් රත් වෙයි.
+Do Not Disturb on|Notifications සහ calls නිසා frame drop වෙනවා.
+*Google Play auto-update pause කරන්න|Game එක ගහද්දී app updates download වුණොත් network සහ CPU ඒවාට යනවා.
+Bluetooth, NFC, Location, auto-sync තාවකාලිකව off|Background වැඩ සහ radios අඩුයි. පොඩි වාසියක්, ඒත් heat එකටත් උදව්.
+Live wallpaper / widgets අඩු කරන්න|Home screen animations GPU එකට වැඩක්.
+Brightness මැදට|Auto-brightness එක සමහරවිට max වෙනවා. Display එකත් heat එකක්.
+Charger එක ගලවලා ගහන්න|Charging වෙද්දී phone එක දෙගුණයක් රත් වෙනවා.
+අනවශ්‍ය bloat apps disable කරන්න|Settings → Apps → Disable. නොදන්න system apps disable කරන්න එපා.
+#🌡️ රත් වීම සහ battery
+*Thermal throttling කියන්නේ මොකද්ද|Phone එක ගොඩක් රත් වුණාම chip එක හානි නොවෙන්න තනිවම වේගය අඩු කරගන්නවා. "ටික වෙලාවකින් lag වෙනවා" කියන එකේ ප්‍රධාන හේතුව ඒකයි.
+Match 2-3කට පස්සේ lag වැඩි වෙනවා නම් ඒක heat|ආරම්භයේ හොඳයි, පස්සේ නරක නම් throttling ලකුණක්.
+Case එක ගලවන්න|Case එක heat ඇතුලේ රඳවනවා.
+සෙවනේ, හුළඟ ඇති තැනක ගහන්න|හිරු එළියේදී heat ඉක්මනින් වැඩි වෙනවා.
+Clip-on cooler fan|ඇත්තටම heat අඩු කරනවා. ඒත් ඉතා ලාභ ඒවා වලට ගුණාත්මක බව අඩුයි.
+*Fridge / Freezer / ice වලට phone එක දාන්න එපා|Condensation නිසා ඇතුලේ දියර හැදිලා hardware එක නරක් වෙන්න පුළුවන්.
+Battery 20% ට අඩු නම් ගහන්න එපා|සමහර phones low battery වලදී performance අඩු කරනවා.
+*පරණ battery එක lag සහ අහම්බෙන් restart වෙන්න හේතු වෙනවා|Battery බිඳුණාම voltage එක පහත වැටිලා phone එක performance අඩු කරනවා. ඇත්ත විසඳුම battery මාරු කිරීමයි.
+විනාඩි 40-60කට පස්සේ පොඩි විවේකයක්|Phone එක සිසිල් වෙන්න ඉඩ දෙනවා.
+#⚙️ Developer options
+Developer options on කරන විදිහ|Settings → About phone → Build number 7 පාරක් තට්ටු කරන්න. ඒක විවෘත කිරීමෙන්ම කිසිවක් වෙනස් වෙන්නේ නෑ.
+Window, Transition, Animator scale තුනම 0.5x හෝ Off|UI animations අඩු වෙලා phone එක ඉක්මන් දැනෙනවා. Game FPS එක ලොකුවට වැඩි නොවුණත් phone එකේ response එක හොඳයි.
+*Samsung: Display → Screen resolution → HD+|Pixels අඩු වෙනවා නිසා GPU වැඩ අඩුයි. (Samsung වල, සමහර model වල.)
+*"Force 4x MSAA" off තියන්න|ඒක on කළොත් GPU බර ගොඩක් වැඩි වෙනවා.
+"Disable HW overlays" on කරන්න එපා|GPU එකෙන් composing කරන නිසා වැඩි වැඩ.
+*"Background process limit" වෙනස් කරන්න එපා|"No background processes" වගේ දේවල් apps නැවත නැවත load කරවා lag සහ battery drain වැඩි කරයි.
+USB debugging පාවිච්චි නැති වෙලාවට off|ආරක්ෂාවටත් හොඳයි.
+තේරෙන්නේ නැති settings වලට අත ගහන්න එපා|වැරදි settings නිසා phone එක අවුල් වෙන්න පුළුවන්.
+#📶 Network සහ Ping
+Ping එක බලන්න|Game එකේ ඉහළ කෙළවරේ ping පෙන්නනවා. ඉහළ/රතු නම් lag එක network එකේ.
+*FPS lag, ping lag, touch lag වෙන වෙනම හඳුනාගන්න|FPS lag: චිත්‍රය ඇදෙනවා. Ping lag: enemies teleport වෙනවා, shots ප්‍රමාදයි. Touch lag: screen එක ස්පර්ශයට ප්‍රමාදයි. හැමදේටම විසඳුම් වෙනස්.
+Router එකට ළං වෙන්න|Signal තද නම් packet loss අඩුයි.
+5GHz Wi-Fi (තියෙනවා නම්)|2.4GHz එක අසල්වැසි routers නිසා තදබදයි.
+Wi-Fi ↔ Mobile data මාරු කරලා බලන්න|එකක් නරක නම් අනික හොඳ වෙන්න පුළුවන්.
+*Wi-Fi / data ඉබේ මාරු වෙන (smart network switch) features off|සමහර phones වල ඒවා match එක මැද connection මාරු කරලා disconnect/lag කරනවා.
+අනිත් අය download/stream කරනවා නම් නවත්වන්න|Bandwidth බෙදෙනවා.
+Router එක restart කරන්න|Connection refresh වෙනවා.
+*VPN සහ "ping booster" apps|බොහෝවිට ping අඩු කරන්නේ නෑ. සමහරවිට වැඩි කරනවා.
+*Private DNS (dns.google / 1dot1dot1dot1.cloudflare-dns.com)|DNS වෙනස් කිරීමෙන් game server එකට connect වෙන/ login වෙන ස්ථාවරභාවය සමහර වෙලාවට හොඳ වෙයි. ඒත් in-game ping එක ලොකුවට අඩු වෙන්නේ නෑ.
+Mobile data නම් signal තද තැනක ඉන්න|ජනේලය ළඟ හෝ ඉහළ තට්ටුවක. ගමන් කරමින් ගහන්න එපා.
+Cloud backup / photo upload නවත්වන්න|Google Photos වගේ upload network එක කනවා.
+රාත්‍රී 8-11 වගේ peak වෙලාවල lag වැඩි වෙන්න පුළුවන්|ISP congestion. වෙලාව වෙනස් කරලා ටෙස්ට් කරන්න.
+#🧹 Storage සහ නඩත්තුව
+*Storage එකේ අවම 15-20% හිස්ව තියන්න|ෆුල් වුණාම flash storage එක slow වෙනවා. Game loading සහ cache writing අමාරු වෙනවා.
+Free Fire cache clear කරන්න (data නෙවෙයි)|Settings → Apps → Free Fire → Storage → Clear cache. Clear data කළොත් local data/settings මැකෙනවා.
+Game එක update කරන්න|Bug fixes වලට. Update එකකින් පස්සේ lag වැඩි වුණොත් graphics settings නැවත බලන්න.
+*SD card එකේ game/data දාන්න එපා|SD card එක internal storage වලට වඩා ගොඩක් slow. Faulty card එකක් lag/freeze කරයි. ගලවලා ටෙස්ට් කරලා බලන්න.
+Photos/videos cloud එකට යවලා phone එක හිස් කරන්න|Storage ඉඩ.
+*Cleaner/Booster apps වලට රැවටෙන්න එපා|ඒවායින් ads සහ drain වැඩි වෙලා ප්‍රතිලාභය අඩුයි. Phone එකේ built-in cleaner එක ඇති.
+නොපාවිච්චි apps uninstall කරන්න|Background services අඩු වෙයි.
+සතියකට වරක් phone එක restart කරන්න|Memory leaks සහ හිරවුණු processes නැති වෙනවා.
+Android system update|Performance fixes ඇතුළත් වෙන්න පුළුවන්. පරණ OS bugs lag වලට හේතු වුණ අවස්ථා තියෙනවා.
+අන්තිම විසඳුම: reinstall / factory reset|ඊට කලින් account එක bind කරන්න (Facebook/Google/ආදිය). නැත්නම් account එක අහිමි වෙන්න පුළුවන්.
+#🎯 Match එක අතරතුර
+*ජනාකීර්ණ නගර, ගොඩනැගිලි ඇතුලට නොබැස පටන් ගන්න|Players, objects, effects වැඩි තැන් වලදී FPS වැඩියෙන් බහිනවා. කැලෑ/පිටිය වැනි හිස් තැන් වල FPS හොඳයි.
+Smoke / grenade / පුපුරන ගොඩක් තියෙන තැන් වලින් FPS drops|Effects වැඩි වෙද්දී GPU බර වැඩියි.
+*Screen record / floating apps / chat heads on කරන්න එපා|Overlay ඒවා CPU/GPU වලින් කොටසක් ගන්නවා.
+Phone screen එක පිරිසිදු කරන්න|දහඩිය, දූවිලි touch response අවුල් කරනවා. ඒක lag එකක් වගේ දැනෙනවා.
+*Thick screen protector සහ glove mode|Touch sensitivity අඩු කරනවා. Glove mode off කරන්න.
+Match 3-4කට පස්සේ Free Fire එක force-stop කරන්න|දිග session එකක memory එක එකතු වෙනවා. ආයෙ open කළාම නැවුම් වෙනවා.
+Frame drop වුණාම app switch කරන්න එපා|ආපහු ආවම resources reload වෙලා තවත් lag එනවා.
+#🚫 මිථ්‍යා සහ අවදානම් දේවල්
+GFX tools / booster APKs|Account ban සහ malware. Lag fix වගේ පෙනුනත් අවදානමක්.
+*"Lag fix" config/OBB mod files|ඒවා ban වෙන්න හේතු වෙයි.
+*Virtual RAM / RAM Plus ඇත්තම RAM නෙවෙයි|Storage එකෙන් RAM වගේ පෙන්නනවා, ඒක slow. Apps ජීවත් කරවන්න උදව් වෙයි, game speed වැඩි කරන්නේ නෑ.
+Root / overclock|Warranty, ban සහ heat අවදානම්. Low-end phone එකට ලොකු වාසියක් නෑ.
+හැම විනාඩියකටම recent apps clear කරන එක ප්‍රයෝජනවත් නෑ|Apps නැවත load වෙද්දී CPU/battery යනවා.
+*"Clear data" එකෙන් lag fix වෙනවා කියන එක වැරදියි|ඒකෙන් ඔයාගේ settings මැකෙනවා. Cache clear කළාම ඇති.
+"Free Fire lag fix hack" කියන links ඔබන්න එපා|Phishing සහ malware වලට තුඩුදෙනවා.
+#📲 Brand අනුව විශේෂ tips
+*Samsung: Game Launcher/Game Booster එකේ performance priority තියන්න|Game එක ගහද්දී battery ඉතුරු කිරීමට වඩා performance එකට priority දෙනවා. එහෙත් phone එක වැඩියෙන් රත් වෙයි.
+Samsung: Settings → Battery → Performance mode (තියෙනවා නම්)|CPU වේගය අඩු නොවෙන්න බලාගන්නවා.
+*Xiaomi/Redmi/Poco: Autostart අනවශ්‍ය apps වලට off කරන්න|Security app → Permissions → Autostart. ඒවා ඉබේම background වල දුවන එක නතර වෙලා RAM සහ CPU ඉතුරු වෙනවා. (පහළ PHONE SETTINGS GUIDE එකේ පියවර තියෙනවා.)
+Xiaomi/Redmi/Poco: Game Turbo වල performance/boost on කරන්න|Free Fire එක Game Turbo list එකට දාලා එතනින්ම ඇරින්න.
+Realme/Oppo: Game Space එකේ performance mode|Game Space → Free Fire → Performance/ Pro gaming mode තියෙනවා නම් on කරන්න.
+Vivo: Game Mode (සමහර model වල Monster mode)|Notifications නවත්වලා performance වැඩි කරනවා. Model එක අනුව නම් වෙනස්.
+Infinix/Tecno: Game Mode / XArena සහ Phone Master|Phone Master එකේ Boost/Clean පාවිච්චි කරන්න, ඒත් ads තියෙන third-party cleaners එපා.
+*iPhone: Low Power Mode off කරන්න|Low Power Mode එකෙන් CPU/GPU වේගය අඩු වෙලා FPS බහිනවා.
+iPhone: Settings → Accessibility → Motion → Reduce Motion|UI animations අඩු වෙලා phone එක ස්ථාවරයි.
+iPhone: Background App Refresh අඩු කරන්න|Background වල දුවන වැඩ අඩුයි, heat අඩුයි.
+#📶 තව network tips
+*Speed එකයි ping එකයි දෙකක්|10Mbps වුණත් ping එක 40ms නම් හොඳට ගහන්න පුළුවන්. 100Mbps වුණත් ping 200ms නම් lag එනවා. Game එකට ping සහ packet loss වැදගත්.
+*Airplane mode එක තත්පර 5ක් on කරලා off කරන්න|Mobile tower එකට අලුතින් connect වෙලා වඩා හොඳ signal එකක් ලැබෙන්න පුළුවන්.
+Preferred network type 4G/LTE කරන්න|3G/2G වලට ඉබේ මාරු වෙන එක නවත්වනවා.
+Mobile hotspot/ tethering off|වෙන devices වලට internet දෙද්දී CPU සහ network බෙදෙනවා.
+Wi-Fi extender එකක් හරහා ගහන්න එපා|Extender ඒවා ping වැඩි කරනවා. Router එකට කෙලින්ම connect වෙන්න.
+Public/ free Wi-Fi වලින් ගහන්න එපා|හැමෝම බෙදාගන්න නිසා ping වැඩියි.
+දවස් ගාණක් on තියෙන router එක සතියකට වරක් restart කරන්න|Memory/ connection tables refresh වෙනවා.
+Date & time Automatic තියන්න|වැරදි වෙලාවක් නිසා සමහර apps/games server එකට connect වෙද්දී error එනවා. (පහළ guide එකේ පියවර තියෙනවා.)
+#🔬 ගැඹුරු දේවල්
+*Ranked වලට කලින් විනාඩි 2ක් Training Ground/සාමාන්‍ය match එකක් ගහන්න|Resources load වෙලා cache warm වෙනවා. පළමු ගහන match එකේ stutter එනවා නම් ඒක ranked වලදී එන්නේ නෑ.
+*Safe mode එකෙන් lag එකට හේතුව හොයාගන්න|Safe mode වල third-party apps ඔක්කොම off. එහිදී හොඳ නම් lag එකට හේතුව ඔයා install කරපු app එකක්. (පහළ guide එකේ පියවර තියෙනවා.)
+Settings → Battery usage බලන්න|බැටරිය/CPU වැඩියෙන් කන app එක හොයාගන්න. අනවශ්‍ය නම් uninstall/disable කරන්න.
+*Gestures / Edge panel / Always-on display off කරන්න|අහම්බෙන් swipe වුණාම game එකෙන් එළියට යනවා. Game Mode වල 'Block gestures/ swipes' තියෙනවා නම් on කරන්න.
+Pop-up ads වැඩි නම් malware ඇති|Unknown apps uninstall කරලා Play Protect scan එකක් දුවන්න. Malware CPU සහ network කන නිසා lag එනවා.
+Free Fire එක external storage (SD) වල නෙවෙයි internal වල තියෙන්න ඕන|Internal storage වේගවත්. SD card එකේ නම් phone settings වලින් internal එකට move කරන්න.
+Phone එකේ පරණ screen guard එක/ screen cracks touch lag හදනවා|Touch lag සහ FPS lag වෙන වෙනම. Touch එකට screen එක/ protector පරීක්ෂා කරන්න.
+විනාඩි 1කට වඩා ping එක රතු නම් Wi-Fi/data මාරු කරන්න|ඒ වෙලාවට ම ඔය match එකේ lag එක network එකෙන්. ඔයාගේ settings නෙවෙයි.`;
+var CATS=[];TIPS.split("\n").forEach(function(l){l=l.trim();if(!l)return;if(l[0]==="#"){CATS.push({n:l.slice(1),t:[]});return}var h=l[0]==="*";if(h)l=l.slice(1);var p=l.split("|");CATS[CATS.length-1].t.push({a:p[0],b:p[1]||"",h:h})});
+function rt(){var f=($("ts").value||"").toLowerCase(),h="",c=0;
+CATS.forEach(function(k,i){var x=k.t.filter(function(t){return !f||(t.a+t.b).toLowerCase().indexOf(f)>-1});if(!x.length)return;c+=x.length;
+h+='<details'+((f||i===0)?" open":"")+'><summary>'+k.n+' ('+x.length+')</summary><div class="bd">'+x.map(function(t){return '<div class="ti"><b>'+t.a+(t.h?'<i class="hd">🔥 ගොඩක් අය දන්නේ නෑ</i>':'')+'</b><span>'+t.b+'</span></div>'}).join("")+'</div></details>'});
+$("tl").innerHTML=h||'<p class="mu">කිසිවක් හමු වුණේ නෑ</p>';$("tc").textContent="මුළු tips: "+c}
+$("ts").addEventListener("input",rt);rt();
+var PG=[
+{t:"1️⃣ Developer options on කරලා animations අඩු කරන්න",w:"UI animations අඩු වෙලා phone එකේ response එක ඉක්මන් වෙනවා.",s:["Settings → About phone වලට යන්න.","Build number (Xiaomi: MIUI version) එක 7 පාරක් ලඟින් ලඟින් තට්ටු කරන්න. 'You are now a developer' කියලා පෙනෙයි.","ආපහු Settings → System → Developer options (Xiaomi: Additional settings → Developer options) ඇරන්න.","පහළට ගිහින් Window animation scale, Transition animation scale, Animator duration scale තුනම 0.5x (හෝ Off) කරන්න."],m:[["About phone",["Device name","Android version","Build number (7 පාරක්)"],2],["Developer options",["Window animation scale: 0.5x","Transition animation scale: 0.5x","Animator duration scale: 0.5x"],0]],n:"Xiaomi/Redmi/Poco වල 7 පාරක් තට්ටු කරන්නේ MIUI/HyperOS version එක."},
+{t:"2️⃣ Battery Saver off කරන්න",w:"Battery Saver on නම් CPU වේගය සහ refresh rate අඩු වෙලා FPS බහිනවා.",s:["Settings → Battery වලට යන්න.","Battery Saver / Power saving mode එක Off කරන්න.","Performance / High performance mode තියෙනවා නම් On කරන්න (phone රත් වෙන්න පුළුවන්)."],m:[["Battery",["Battery usage","Battery Saver: ON ⛔","Performance mode"],1]],n:"Samsung: Battery → Power saving · Oppo/Realme: Battery → Power Saving Mode."},
+{t:"3️⃣ Game Mode එකට Free Fire එකතු කරන්න",w:"Game Mode එකෙන් notifications නවත්වලා CPU/GPU වලට priority දෙනවා.",s:["ඔයාගේ phone එකේ Game Mode app එක ඇරන්න: Xiaomi → Security app → Game Turbo · Samsung → Settings → Advanced features → Game Launcher · Oppo/Realme → Game Space · Vivo → Game Mode · Infinix/Tecno → Game Mode/XArena.","Free Fire එක list එකට එකතු කරන්න.","Performance mode එක High කරන්න සහ notifications block කරන්න On කරන්න.","ඊළඟ පාරෙන් Free Fire එක ඇරෙන්න ඕන ඒ Game Mode එකෙන්."],m:[["Game Mode",["Free Fire ✅ added","Performance: High","Block notifications: ON"],1]]},
+{t:"4️⃣ Refresh rate එක High/Auto කරන්න",w:"Display එක 60Hz ට lock කරලා තියෙනවා නම් game FPS එකත් 60 ට සීමා වෙනවා.",s:["Settings → Display වලට යන්න.","Refresh rate (Smooth display) තට්ටු කරන්න.","High (90Hz/120Hz) හෝ Auto තෝරන්න. රත් වෙනවා නම් Standard (60Hz) වලට හරවන්න."],m:[["Display",["Brightness","Refresh rate","Screen resolution"],1],["Refresh rate",["Standard 60Hz","High 90Hz ✅"],1]],n:"ඒ option එක නැත්නම් ඔයාගේ phone එක 60Hz විතරයි."},
+{t:"5️⃣ Screen resolution අඩු කරන්න (තියෙනවා නම්)",w:"Pixels අඩුවෙද්දී GPU වැඩ අඩු වෙලා FPS වැඩි වෙනවා. පෙනුම ටිකක් අඩු වෙයි.",s:["Settings → Display → Screen resolution වලට යන්න.","FHD+ වලින් HD+ වලට මාරු කරන්න.","Apply එබුවම screen එක ටිකක් blink වෙයි."],m:[["Display",["Brightness","Screen resolution","Font size"],1],["Screen resolution",["HD+","FHD+ ✅ දැන්","WQHD+"],0]],n:"Samsung, Oppo, Realme වගේ සමහර phones වල විතරයි. නැත්නම් මේක මඟ හරින්න."},
+{t:"6️⃣ Free Fire cache clear කරන්න",w:"පරණ cache එකතු වුණාම loading සහ stutter වැඩි වෙනවා.",s:["Settings → Apps → Free Fire වලට යන්න.","Storage (Storage & cache) ඇරන්න.","Clear cache එබුවම ඇති. ⚠️ Clear data එපා, ඒකෙන් ඔයාගේ local data/settings මැකෙනවා."],m:[["Free Fire · Storage",["Clear data ⛔","Clear cache ✅"],1]]},
+{t:"7️⃣ Play Store auto-update නවත්වන්න (ගහනකොට)",w:"Game එක ගහද්දී background updates download වෙන්නේ නැතුව network සහ CPU ඉතුරු වෙනවා.",s:["Play Store ඇරලා උඩ දකුණේ profile icon එක තට්ටු කරන්න.","Settings → Network preferences → Auto-update apps වලට යන්න.","Don't auto-update apps තෝරන්න. පස්සේ කලින් කලට අතින් update කරන්න මතක තියාගන්න."],m:[["Network preferences",["Auto-download apps","Auto-update apps","Don't auto-update ✅"],1]]},
+{t:"8️⃣ Do Not Disturb on කරන්න",w:"ගහද්දී notification/call popups නිසා frame drop වීම නවතිනවා.",s:["Screen එක උඩින් පහළට අදින්න (quick panel).","Do Not Disturb (DND) tile එක තට්ටු කරලා On කරන්න.","Tile එක නැත්නම් Settings → Sound → Do Not Disturb."],m:[["Quick panel",["Wi-Fi","Do Not Disturb","Flashlight"],1]]},
+{t:"9️⃣ Storage එක හිස්ද කියලා බලන්න",w:"Storage ෆුල් වුණාම flash storage එක slow වෙලා loading සහ stutter වැඩි වෙනවා.",s:["Settings → Storage (Device care → Storage) වලට යන්න.","අඩුම ගාණේ 15-20% හිස් තියෙන්න ඕන.","අඩු නම් photos/videos Google Photos වලට හෝ PC එකට යවලා මකන්න, නැවැත්තෙන් අනවශ්‍ය apps uninstall කරන්න."],m:[["Storage",["Used 52GB / 64GB ⛔","Free up space ✅"],1]]}
+
+,{t:"🔟 Xiaomi/Redmi/Poco: Autostart අනවශ්‍ය apps off කරන්න",w:"ඒවා ඉබේම background වල දුවන එක නවතිනවා, RAM සහ CPU ඉතුරු වෙනවා.",s:["Security app ඇරන්න.","Permissions → Autostart වලට යන්න.","ඔයාට අවශ්‍ය නැති apps වල switch එක Off කරන්න (Free Fire නම් off කරන්න එපා)."],m:[["Autostart",["Facebook ⛔ Off","TikTok ⛔ Off","Free Fire (තියන්න)"],0]],n:"Xiaomi/Redmi/Poco (MIUI/HyperOS) වල විතරයි."},
+{t:"1️⃣1️⃣ Date & time Automatic කරන්න",w:"වැරදි වෙලාවක් නිසා සමහර games/apps server connect වෙද්දී error එනවා.",s:["Settings → System → Date & time (Additional settings → Date & time) වලට යන්න.","Set time automatically (Automatic date & time) On කරන්න.","Time zone එකත් automatic."],m:[["Date & time",["Set time automatically ✅","Set time zone automatically ✅"],0]]},
+{t:"1️⃣2️⃣ Private DNS (අත්හදා බලන්න)",w:"සමහර වෙලාවට game server connect/login ස්ථාවර වෙයි. in-game ping එක ලොකුවට අඩු වෙන්නේ නෑ.",s:["Settings → Network & internet (Samsung: Connections → More connection settings, Xiaomi: Connection & sharing) → Private DNS.","Private DNS provider hostname තෝරන්න.","dns.google ගහලා Save කරන්න. (නැත්නම් 1dot1dot1dot1.cloudflare-dns.com)","හොඳ නැත්නම් ආයෙ Automatic වලට හරවන්න."],m:[["Private DNS",["Off","Automatic","Provider hostname: dns.google ✅"],2]]},
+{t:"1️⃣3️⃣ Safe mode එකෙන් lag එකට හේතුව හොයන්න",w:"Safe mode වල third-party apps ඔක්කොම නවතිනවා. ඒක සුමට නම් ඔයා install කරපු app එකක් lag හදනවා.",s:["Power button එක අල්ලලා Power off option එක long-press කරන්න.","Safe mode තෝරන්න (OK).","Free Fire එකක් අරන් lag එක තියෙනවාද බලන්න. (Game එක Safe mode වල නොයන්න පුළුවන්.)","පිටවෙන්න phone එක සාමාන්‍ය විදිහට restart කරන්න."],m:[["Power menu",["Restart","Power off (long press)","Safe mode ✅"],2]],n:"Brand එක අනුව ක්‍රමය වෙනස්. නොයන්නේ නම් 'phone model + safe mode' කියලා search කරන්න."}
+];
+function mk(t,r,h){return '<div class="ph"><div class="h">'+t+'</div>'+r.map(function(x,i){return '<div class="pr'+(i===h?' hl':'')+'">'+x+(i===h?'<span class="tp">👆</span>':'')+'</div>'}).join("")+'</div>'}
+$("pl").innerHTML=PG.map(function(g,i){return '<details'+(i===0?' open':'')+'><summary>'+g.t+'</summary><div class="bd"><p class="mu" style="margin:4px 0 8px">'+g.w+'</p><ol class="st">'+g.s.map(function(x){return '<li>'+x+'</li>'}).join("")+'</ol><div class="scs">'+g.m.map(function(m){return mk(m[0],m[1],m[2])}).join("")+'</div>'+(g.n?'<p class="mu">'+g.n+'</p>':'')+'</div></details>'}).join("");
+$("m3").addEventListener("click",function(){show("ps")});$("p1").addEventListener("click",goS);$("p2").addEventListener("click",function(){show("menu")});
+function fx(x,y){var r=document.createElement("i");r.className="rp";r.style.left=x+"px";r.style.top=y+"px";document.body.appendChild(r);setTimeout(function(){r.remove()},700);
+for(var i=0;i<6;i++){var p=document.createElement("i"),a=Math.random()*6.283,d=45+Math.random()*55;p.className="sp";p.style.left=x+"px";p.style.top=y+"px";p.style.setProperty("--x",Math.cos(a)*d+"px");p.style.setProperty("--y",Math.sin(a)*d+"px");document.body.appendChild(p);(function(q){setTimeout(function(){q.remove()},650)})(p)}}
+document.addEventListener("pointerdown",function(e){var t=e.target.closest("button,summary");if(!t)return;fx(e.clientX,e.clientY);t.classList.remove("fl");void t.offsetWidth;t.classList.add("fl");try{navigator.vibrate&&navigator.vibrate(12)}catch(x){}});
+</script>
+</body>
+</html>
